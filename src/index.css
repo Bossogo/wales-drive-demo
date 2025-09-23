@@ -1,7 +1,12 @@
-@import "tailwindcss/theme" layer(theme);
-@import "tailwindcss/preflight" layer(base);
-@import "tailwindcss/utilities" layer(utilities);
+@import "tailwindcss";
 
+@theme {
+  --color-brand-purple: #5A006F;
+  --color-brand-plum: #72286F;
+  --color-brand-light: #F2E6F2;
+  --color-brand-orange: #F4831F;
+  --color-brand-red: #C12B26;
+}
 
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
@@ -37,4 +42,9 @@ body {
   button {
     background-color: #f9f9f9;
   }
+}
+#root {
+  width: 100%;
+  margin: 0 auto
+  text-align: center;
 }
